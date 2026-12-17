@@ -1,0 +1,38 @@
+{
+  "name": "mcp-dummy-server",
+  "version": "1.0.0",
+  "description": "Abhängigkeitsfreier Dummy-MCP-Server über stdio zum Testen von MCP-Clients",
+  "license": "MIT",
+  "author": "Wasserkanne",
+  "homepage": "https://github.com/Wasserkanne/mcp-dummy-server#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wasserkanne/mcp-dummy-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Wasserkanne/mcp-dummy-server/issues"
+  },
+  "main": "server.js",
+  "bin": {
+    "mcp-dummy-server": "server.js"
+  },
+  "files": [
+    "server.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dummy",
+    "stdio",
+    "test"
+  ]
+}
